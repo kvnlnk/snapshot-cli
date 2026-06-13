@@ -1,0 +1,42 @@
+{
+  "name": "snapshot-cli",
+  "version": "0.1.0",
+  "description": "CLI tool to generate styled terminal screenshots as SVG",
+  "type": "module",
+  "bin": {
+    "snapshot": "./bin/snapshot.js"
+  },
+  "main": "./src/index.js",
+  "files": [
+    "bin/",
+    "src/",
+    "themes/",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "start": "node bin/snapshot.js",
+    "test": "node --test test/*.test.js",
+    "prepublishOnly": "npm test"
+  },
+  "keywords": [
+    "cli",
+    "screenshot",
+    "terminal",
+    "svg",
+    "ansi",
+    "documentation"
+  ],
+  "author": "kvnlnk",
+  "license": "MIT",
+  "dependencies": {
+    "commander": "^12.0.0",
+    "strip-ansi": "^7.1.0"
+  },
+  "optionalDependencies": {
+    "sharp": "^0.33.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
