@@ -690,6 +690,22 @@ abbr {
   text-decoration: underline;
 }
 
+.footer-sep {
+  margin: 0 var(--spacing-xs);
+  color: var(--gray-dim);
+}
+
+.footer-link-text {
+  color: var(--gray);
+  text-decoration: none;
+  font-size: var(--font-size-sm);
+}
+
+.footer-link-text:hover {
+  color: var(--green);
+  text-decoration: underline;
+}
+
 /* ---- Terminal Color Helpers ---- */
 .t-green  { color: var(--green); }
 .t-amber  { color: var(--amber); }
